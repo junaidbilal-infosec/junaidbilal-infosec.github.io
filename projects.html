@@ -9,10 +9,22 @@
 <main><section class="pale"><div class="wrap reveal"><div class="eyebrow">Selected work</div><h2>Projects</h2>
 <details open><summary>1. C++ Windows Security Log Analyzer <span class="tag wip">In Development</span></summary>
 <p>A C++ project intended to query Windows Security event records and present selected security activity in a readable format, connecting C++ programming with defensive security monitoring.</p>
-<h3>Current technical focus (learning)</h3><ul class="clean"><li>Windows Event Log API: EvtQuery and the role of EVT_HANDLE</li><li>Query options such as EvtQueryChannelPath and filtering by Event ID</li><li>Error handling with GetLastError() and cleanup with EvtClose()</li><li>Planning record retrieval and rendering with EvtNext and EvtRender</li></ul>
-<h3>Planned capabilities (not yet completed)</h3><ul class="clean"><li>Count and review successful and failed logons (4624, 4625)</li><li>Display event details such as time and account where available</li><li>Process and port information as a later module</li><li>Simple user interface after the core workflow works</li></ul>
+<h3>Current technical focus</h3>
+<ul class="clean">
+<li>Reading and analysing selected events (4624, 4625, 4634, 4648, 4672, 4688, 4720, 4726, 4740) from the Windows Security Event Log</li>
+<li>Extracting usernames, timestamps and event information from event data rendered as XML</li>
+<li>Counting failed login attempts by username and identifying accounts with more than five failed attempts for further investigation</li>
+<li>Generating a security report in a text file</li>
+<li>Windows Event Log API: <code>EvtQuery()</code>, <code>EvtNext()</code>, <code>EvtRender()</code> and <code>EvtClose()</code></li>
+<li>Built with C++, XML parsing, VS Code and MSYS2 UCRT64 / GCC</li>
+</ul>
+<h3>Planned capabilities (not yet implemented)</h3>
+<ul class="clean">
+<li>Process and port information as a separate module</li>
+<li>Simple graphical user interface</li>
+</ul>
 <h3>Security Event IDs being studied</h3><div class='tablewrap'><table><tr><th>Event ID</th><th>Meaning</th></tr><tr><td>4624</td><td>Successful logon</td></tr><tr><td>4625</td><td>Failed logon</td></tr><tr><td>4634</td><td>Logoff</td></tr><tr><td>4648</td><td>Explicit credentials</td></tr><tr><td>4672</td><td>Special privileges</td></tr><tr><td>4688</td><td>Process creation</td></tr><tr><td>4720</td><td>User account created</td></tr><tr><td>4726</td><td>User account deleted</td></tr><tr><td>4740</td><td>Account locked out</td></tr></table></div>
-<h3>Evidence (to be added)</h3><div class='grid'><div><div><a class="btn" href="https://github.com/junaidbilal-infosec/windows-log-analyzer" target="_blank" rel="noopener">View Source Code on GitHub</a></div></div><div><div class="ph">Source code</div></div><div><div class="ph">Build instructions</div></div><div><div class="ph">Tested output</div></div><div><div class="ph">Screenshots</div></div><div><div class="ph">Project documentation</div></div></div></details>
+<h3>Evidence (to be added)</h3><div class='grid'><div><div><a class="btn" href="https://github.com/junaidbilal-infosec/windows-log-analyzer" target="_blank" rel="noopener">View Source Code on GitHub</a></div></div><div><a class="btn" href="https://github.com/junaidbilal-infosec/windows-log-analyzer/tree/main" target="_blank" rel="noopener">Browse Source Files</a></div><div><a class="btn" href="https://github.com/junaidbilal-infosec/windows-log-analyzer#how-to-build-and-run" target="_blank" rel="noopener">Build Instructions</a></div><div><div class="ph">Tested output</div></div><div><div class="ph">Screenshots</div></div><div><div class="ph">Project documentation</div></div></div></details>
 <details><summary>2. Python File-Update Algorithm <span class="tag">Course Practical Activity</span></summary>
 <p>A Python exercise using algorithmic logic to process file information and perform file updates. This is a course practical activity, not an independent advanced project.</p>
 <div class='grid'><div><div class="ph">Objective</div></div><div><div class="ph">Algorithm explanation</div></div><div><div class="ph">Python source code</div></div><div><div class="ph">Sample input</div></div><div><div class="ph">Sample output</div></div><div><div class="ph">What I learned</div></div></div><p>Sections will be filled in from the actual script and results.</p></details>
